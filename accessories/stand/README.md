@@ -2,7 +2,7 @@
 
 An adjustable stand for the OpenFlight unit. Four locking legs set the height, a bullseye level shows when it's level, and an optional bracket holds a laser pointer for aiming. The legs have a height scale, and with the IWR legs it reads your **IWR radar height** directly, ready to enter in your config.
 
-Fits every `v1` shell, with or without feet: the feet drop into the four round pockets in the deck, so the unit sits flat on it either way.
+Fits every `v1` shell, with or without feet: the feet drop through four round holes in the deck, so the case sits directly on the deck and the leg scale reads the same either way.
 
 ![Front render](renders/front.png)
 ![Rear render](renders/rear.png)
